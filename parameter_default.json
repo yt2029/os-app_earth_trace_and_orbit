@@ -1,0 +1,75 @@
+{
+  "spacecraft": {
+    "name": "デモ衛星",
+    "mass_kg": 500,
+    "cross_sectional_area_m2": 2.0,
+    "drag_coefficient": 2.2
+  },
+  "orbital_elements": {
+    "semi_major_axis_km": 6871.0,
+    "eccentricity": 0.0001,
+    "inclination_deg": 51.6,
+    "right_ascension_of_ascending_node_deg": 0.0,
+    "argument_of_periapsis_deg": 0.0,
+    "true_anomaly_deg": 0.0
+  },
+  "simulation_parameters": {
+    "simulation_duration_hours": 24,
+    "time_step_minutes": 1,
+    "j2_perturbation": true,
+    "atmospheric_drag": false
+  },
+  "visualization_settings": {
+    "earth_radius_scale": 1.0,
+    "orbit_line_width": 2,
+    "ground_track_points": 1000,
+    "show_ground_track": true,
+    "show_orbit_3d": true
+  },
+  "preset_orbits": {
+    "iss": {
+      "name": "国際宇宙ステーション (ISS)",
+      "semi_major_axis_km": 6793.0,
+      "eccentricity": 0.0006,
+      "inclination_deg": 51.6,
+      "description": "高度約408km、軌道周期約93分"
+    },
+    "sun_synchronous": {
+      "name": "太陽同期軌道",
+      "semi_major_axis_km": 7178.0,
+      "eccentricity": 0.001,
+      "inclination_deg": 98.2,
+      "description": "高度約800km、常に同じ太陽時間で地表を通過"
+    },
+    "geostationary": {
+      "name": "静止軌道",
+      "semi_major_axis_km": 42164.170,
+      "eccentricity": 0.0,
+      "inclination_deg": 0.0,
+      "description": "高度約35,786km、地球の自転と同期"
+    },
+    "qzs": {
+      "name": "準天頂軌道 (QZS/みちびき)",
+      "semi_major_axis_km": 42164.170,
+      "eccentricity": 0.075,
+      "inclination_deg": 41.0,
+      "right_ascension_of_ascending_node_deg": 274.0,
+      "argument_of_periapsis_deg": 270.0,
+      "true_anomaly_deg": 180.0,
+      "description": "日本上空（東経135°）で8の字軌道を描く"
+    },
+    "polar": {
+      "name": "極軌道",
+      "semi_major_axis_km": 7178.0,
+      "eccentricity": 0.001,
+      "inclination_deg": 90.0,
+      "description": "高度約800km、地球の極を通過"
+    }
+  },
+  "constants": {
+    "earth_radius_km": 6371.0,
+    "earth_mu_km3_s2": 398600.4418,
+    "j2": 1.08263e-3,
+    "earth_rotation_rate_rad_s": 7.29211576e-5
+  }
+}
